@@ -7,13 +7,13 @@ import System.Exit (die)
 import System.Environment (getArgs)
 
 sourceFile :: FilePath
-sourceFile = "examples/badLet.vhs"
+sourceFile = "examples/adder.vhs"
 
 inputs :: InputEnvironment
---inputs = [("a", UIntValue 8 200), ("b", UIntValue 8 100)] --adder
+inputs = [("a", UIntValue 8 200), ("b", UIntValue 8 100)] --adder
 --inputs = [("cond", BoolValue True), ("x", SIntValue 8 12), ("y", SIntValue 8 (-25))] --mux
 --inputs = [("a", UIntValue 8 200), ("b", UIntValue 8 0)] --zerodivide
-inputs = [("a", UIntValue 8 200), ("b", UIntValue 8 100)] --badLet
+--inputs = [("a", UIntValue 8 200), ("b", UIntValue 8 100)] --badLet
 
 runWithTrace :: String -> [(String, Value)] -> IO ()
 runWithTrace source inputs = do
